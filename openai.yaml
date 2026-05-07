@@ -1,0 +1,7 @@
+interface:
+  display_name: "Bounded Iteration"
+  short_description: "限定轮次的自主修改与测试闭环"
+  default_prompt: "Use $bounded-iteration-loop to run a bounded fix-and-test loop with a clear round limit and per-round verification."
+
+policy:
+  allow_implicit_invocation: true
